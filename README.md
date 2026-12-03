@@ -1,4 +1,6 @@
 # Mariemiliam
- william allemand
- Emilie Desbos
- Marie-Lou Cerutti
+# Projet NSI
+## Équipe
+ - william allemand 
+ - Emilie Desbos
+ - Marie-Lou Cerutti
