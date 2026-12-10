@@ -3,4 +3,5 @@
 ## Équipe
  - william allemand (a)
  - Emilie Desbos (b)
- - Marie-Lou Cerutti (c) 
+ - Marie-Lou Cerutti (c)
+ 
