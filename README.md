@@ -1,6 +1,6 @@
 # Mariemiliam
 # Projet NSI
 ## Équipe
- - william allemand 
- - Emilie Desbos
- - Marie-Lou Cerutti
+ - william allemand (a)
+ - Emilie Desbos (b)
+ - Marie-Lou Cerutti (c)
