@@ -1,0 +1,7 @@
+Le code du projet est placé sous licence GNU General Public License, version 3 ou ultérieure (GPL v3+).
+
+Les textes et la documentation du projet sont placés sous licence Creative Commons Attribution - Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0).
+
+Licence GPL v3 : https://www.gnu.org/licenses/gpl-3.0.html
+
+Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/deed.fr
